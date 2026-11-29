@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>King IPTV Player: M3U &amp; Xtream Player for Android &amp; iOS</title>
-<meta name="description" content="Free, ad-free IPTV player for Android, iPhone and iPad. Add your own M3U playlist or Xtream Codes login. Live TV, films, series. No channels included.">
+<meta name="description" content="Free, ad-free IPTV player for Android, iPhone, iPad and Mac. Add your own M3U playlist or Xtream Codes login. Live TV, films, series, Continue Watching and offline downloads. No channels included.">
 <link rel="canonical" href="https://kingiptv.zaplatform.com/">
 <meta name="theme-color" content="#0B0C0E">
 <meta name="apple-itunes-app" content="app-id=6807144978">
@@ -15,7 +15,7 @@
 <meta property="og:site_name" content="King IPTV Player">
 <meta property="og:locale" content="en">
 <meta property="og:title" content="King IPTV Player: M3U &amp; Xtream Codes IPTV player">
-<meta property="og:description" content="A calm, ad-free IPTV player for Android, iPhone and iPad. You supply the playlist; the app plays it well.">
+<meta property="og:description" content="A calm, ad-free IPTV player for Android, iPhone, iPad and Mac. You supply the playlist; the app plays it well.">
 <meta property="og:url" content="https://kingiptv.zaplatform.com/">
 <meta property="og:image" content="https://kingiptv.zaplatform.com/og.png">
 <meta property="og:image:width" content="1024">
@@ -41,13 +41,17 @@
       "downloadUrl": "https://play.google.com/store/apps/details?id=com.zaplatform.kingiptv",
       "installUrl": "https://play.google.com/store/apps/details?id=com.zaplatform.kingiptv",
       "image": "https://kingiptv.zaplatform.com/icon.png",
-      "screenshot": ["https://kingiptv.zaplatform.com/assets/shots/android/home.webp", "https://kingiptv.zaplatform.com/assets/shots/android/livetv.webp", "https://kingiptv.zaplatform.com/assets/shots/android/categories.webp", "https://kingiptv.zaplatform.com/assets/shots/android/movies.webp"],
+      "screenshot": ["https://kingiptv.zaplatform.com/assets/shots/android/home.webp", "https://kingiptv.zaplatform.com/assets/shots/android/movie-detail.webp", "https://kingiptv.zaplatform.com/assets/shots/android/downloads.webp", "https://kingiptv.zaplatform.com/assets/shots/android/livetv.webp", "https://kingiptv.zaplatform.com/assets/shots/android/settings.webp"],
       "featureList": [
         "Xtream Codes API login",
         "M3U and M3U8 playlists by link or file",
         "Multiple playlist sources",
         "Live TV with now and next from the provider EPG (XMLTV)",
         "Films and series with resume",
+        "Continue Watching on Home, with the next episode ready",
+        "Offline downloads of films and episodes, Wi-Fi only by default",
+        "Provider account details for Xtream Codes logins: status, connections in use, expiry",
+        "Added dates, with NEW on titles added in the last seven days",
         "Category picker with channel counts",
         "Search across the whole playlist",
         "Favourites per source",
@@ -64,22 +68,26 @@
       "@id": "https://kingiptv.zaplatform.com/#ios",
       "name": "King IPTV Player",
       "alternateName": "King IPTV",
-      "description": "An ad-free IPTV player for iPhone and iPad that plays your own M3U / M3U8 playlist or Xtream Codes login, with live TV, an EPG guide, films and series. It hosts and provides no content.",
+      "description": "An ad-free IPTV player for iPhone, iPad and Mac that plays your own M3U / M3U8 playlist or Xtream Codes login, with live TV, an EPG guide, films and series. It hosts and provides no content.",
       "applicationCategory": "MultimediaApplication",
       "applicationSubCategory": "IPTV player",
-      "operatingSystem": "iOS 17.0 or later",
+      "operatingSystem": "iOS 17.0 or later, iPadOS 17.0 or later, macOS 14.0 or later",
       "inLanguage": "en",
       "url": "https://kingiptv.zaplatform.com/",
       "downloadUrl": "https://apps.apple.com/gb/app/king-iptv-player/id6807144978",
       "installUrl": "https://apps.apple.com/gb/app/king-iptv-player/id6807144978",
       "image": "https://kingiptv.zaplatform.com/icon.png",
-      "screenshot": ["https://kingiptv.zaplatform.com/assets/shots/ios/home.webp", "https://kingiptv.zaplatform.com/assets/shots/ios/livetv.webp", "https://kingiptv.zaplatform.com/assets/shots/ios/categories.webp", "https://kingiptv.zaplatform.com/assets/shots/ios/movies.webp"],
+      "screenshot": ["https://kingiptv.zaplatform.com/assets/shots/ios/home.webp", "https://kingiptv.zaplatform.com/assets/shots/ios/movie-detail.webp", "https://kingiptv.zaplatform.com/assets/shots/ios/downloads.webp", "https://kingiptv.zaplatform.com/assets/shots/ios/livetv.webp", "https://kingiptv.zaplatform.com/assets/shots/ios/settings.webp"],
       "featureList": [
         "Xtream Codes API login",
         "M3U and M3U8 playlists by link or file",
         "Multiple playlist sources",
         "Live TV with now and next from the provider EPG (XMLTV)",
         "Films and series with resume",
+        "Continue Watching on Home, with the next episode ready",
+        "Offline downloads of films and episodes, Wi-Fi only by default",
+        "Provider account details for Xtream Codes logins: status, connections in use, expiry",
+        "Added dates, with NEW on titles added in the last seven days",
         "Category picker with channel counts",
         "Search across the whole playlist",
         "Favourites per source",
@@ -110,9 +118,11 @@
         { "@type": "Question", "name": "Is King IPTV Player free?",
           "acceptedAnswer": { "@type": "Answer", "text": "Yes. It is free on Google Play and the App Store, with no ads, no subscription and no in-app purchases." } },
         { "@type": "Question", "name": "Which devices does King IPTV Player run on?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Android phones and tablets running Android 7.0 or later, and iPhones and iPads running iOS 17 or later." } },
+          "acceptedAnswer": { "@type": "Answer", "text": "Android phones and tablets running Android 7.0 or later, iPhones and iPads running iOS 17 or later, and Macs running macOS 14 or later (the same App Store download)." } },
         { "@type": "Question", "name": "Does King IPTV Player collect my data?",
           "acceptedAnswer": { "@type": "Answer", "text": "Only anonymous usage statistics: which screens are opened and whether a stream played, through Firebase Analytics. Never your logins, links or channel names. Your provider password is encrypted on the device, with an Android keystore key or the iOS keychain, and is sent only to the server you entered. There is no account, no advertising ID and no server of ours." } },
+        { "@type": "Question", "name": "Can I watch King IPTV Player without a connection?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Yes, films and episodes. Download them from their page and they play from the phone later. Live channels can't be downloaded. Downloads wait for Wi-Fi unless you allow mobile data." } },
         { "@type": "Question", "name": "Why won't a channel play in King IPTV Player?",
           "acceptedAnswer": { "@type": "Answer", "text": "The app first tries the system player (ExoPlayer on Android, AVFoundation on iOS) and switches to libVLC automatically if a stream fails. If it still won't play, open Stream info in the player: it shows what the server actually sent, which usually tells you whether the problem is the app, your network or the provider." } }
       ]
@@ -296,7 +306,7 @@ section.block { padding: 88px 0; }
   padding: 4px var(--gutter) 20px;
   margin: 0 calc(var(--gutter) * -1); scrollbar-width: thin; scrollbar-color: var(--raised) transparent;
 }
-@media (min-width: 1100px) { .strip { grid-auto-columns: 1fr; overflow: visible; padding-inline: 0; margin: 0; } }
+@media (min-width: 1100px) { .strip { grid-auto-columns: calc((100% - 80px) / 4.4); padding-inline: 0; margin: 0; } }
 .shot { margin: 0; scroll-snap-align: start; }
 .shot .device { transition: opacity .25s var(--ease); }
 .shot figcaption { margin-top: 18px; }
@@ -406,6 +416,10 @@ footer a:hover { color: var(--text); }
   <symbol id="i-gauge" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m12 14 4-4"/><path d="M3.3 19a10 10 0 1 1 17.4 0"/></symbol>
   <symbol id="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></symbol>
   <symbol id="i-lock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></symbol>
+  <symbol id="i-resume" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="m10 8.5 5 3.5-5 3.5z"/></symbol>
+  <symbol id="i-download" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></symbol>
+  <symbol id="i-user" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0"/><path d="M16 4.5a3.5 3.5 0 0 1 0 7"/><path d="M18.5 14.5a6.5 6.5 0 0 1 3 5.5"/></symbol>
+  <symbol id="i-sparkle" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v4M12 17v4M3 12h4M17 12h4"/><path d="m6.3 6.3 2.1 2.1M15.6 15.6l2.1 2.1M6.3 17.7l2.1-2.1M15.6 8.4l2.1-2.1"/></symbol>
   <symbol id="i-phone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M12 18h.01"/></symbol>
 </svg>
 
@@ -439,7 +453,7 @@ footer a:hover { color: var(--text); }
         <p class="lead">
           Paste an M3U link or your Xtream Codes login and King IPTV Player sorts
           thousands of channels, films and series into something you can actually browse.
-          On iPhone and Android.
+          On iPhone, Android and Mac.
         </p>
         <div class="ctas">
           <a class="store store-play" href="https://play.google.com/store/apps/details?id=com.zaplatform.kingiptv">
@@ -451,21 +465,22 @@ footer a:hover { color: var(--text); }
             <span><small>Download on the</small><strong>App Store</strong></span>
           </a>
         </div>
-        <p class="fine">Includes no channels. You bring the playlist from a provider you already use.</p>
+        <p class="fine">Includes no channels. You bring the playlist from a provider you already use.
+           The App Store download also runs on iPad and Mac.</p>
       </div>
 
       <div class="duo">
         <figure>
           <div class="device">
             <img src="assets/shots/ios/home.webp" width="720" height="1565"
-                 alt="King IPTV Player on iPhone: the Home screen with rows of live channels grouped into News, Sport and Movies.">
+                 alt="King IPTV Player on iPhone: Home, with Continue Watching, recently added films marked NEW, and recently added series.">
           </div>
           <figcaption class="device-label">iPhone</figcaption>
         </figure>
         <figure>
           <div class="device android">
-            <img src="assets/shots/android/livetv.webp" width="720" height="1606"
-                 alt="King IPTV Player on Android: the Live TV list with a channel search field and a Categories button.">
+            <img src="assets/shots/android/home.webp" width="720" height="1606"
+                 alt="King IPTV Player on Android: Home, with Continue Watching and recently added films and series.">
           </div>
           <figcaption class="device-label">Android</figcaption>
         </figure>
@@ -491,7 +506,7 @@ footer a:hover { color: var(--text); }
       <div class="tour-top">
         <div class="head">
           <span class="eyebrow">Real screens · captured from the apps</span>
-          <h2 id="screens-h">Six tabs' worth of calm.</h2>
+          <h2 id="screens-h">Seven screens, all of them calm.</h2>
           <p>Every screenshot here was taken from the shipping app, running a made-up demo playlist.
              No mock-ups, no real broadcasters.</p>
         </div>
@@ -507,28 +522,32 @@ footer a:hover { color: var(--text); }
 
       <div class="strip" id="strip" role="tabpanel" tabindex="0" aria-label="App screenshots">
         <figure class="shot">
-          <div class="device" data-frame><img data-shot="home" src="assets/shots/ios/home.webp" width="720" height="1565" loading="lazy" alt="Home: live channels in horizontal rows by category."></div>
-          <figcaption><span class="n">01</span><h3>Home</h3><p>Your playlist as rows by category: News, Sport, Movies, Kids.</p></figcaption>
+          <div class="device" data-frame><img data-shot="home" src="assets/shots/ios/home.webp" width="720" height="1565" loading="lazy" alt="Home: Continue Watching, recently added films with NEW badges, recently added series."></div>
+          <figcaption><span class="n">01</span><h3>Home</h3><p>Continue Watching, what your provider just added, and your channels on now.</p></figcaption>
         </figure>
         <figure class="shot">
-          <div class="device" data-frame><img data-shot="livetv" src="assets/shots/ios/livetv.webp" width="720" height="1565" loading="lazy" alt="Live TV: a searchable channel list with favourite stars."></div>
-          <figcaption><span class="n">02</span><h3>Live TV</h3><p>Search as you type, star favourites, keep provider prefixes readable.</p></figcaption>
+          <div class="device" data-frame><img data-shot="livetv" src="assets/shots/ios/livetv.webp" width="720" height="1565" loading="lazy" alt="Live TV: a searchable channel list with what is on now and favourite stars."></div>
+          <figcaption><span class="n">02</span><h3>Live TV</h3><p>Search as you type, star favourites, see what is on now.</p></figcaption>
         </figure>
         <figure class="shot">
-          <div class="device" data-frame><img data-shot="categories" src="assets/shots/ios/categories.webp" width="720" height="1565" loading="lazy" alt="Categories: a filterable list of every category with channel counts."></div>
-          <figcaption><span class="n">03</span><h3>Categories</h3><p>Hundreds of groups, filterable, and no name is ever cut off.</p></figcaption>
+          <div class="device" data-frame><img data-shot="movies" src="assets/shots/ios/movies.webp" width="720" height="1565" loading="lazy" alt="Movies: a poster grid with ratings and NEW badges on this week’s additions."></div>
+          <figcaption><span class="n">03</span><h3>Movies</h3><p>A poster grid with ratings, and NEW on anything added this week.</p></figcaption>
         </figure>
         <figure class="shot">
-          <div class="device" data-frame><img data-shot="movies" src="assets/shots/ios/movies.webp" width="720" height="1565" loading="lazy" alt="Movies: a poster grid with search and categories."></div>
-          <figcaption><span class="n">04</span><h3>Movies</h3><p>Your provider's film library as a poster grid, with plot and cast.</p></figcaption>
+          <div class="device" data-frame><img data-shot="movie-detail" src="assets/shots/ios/movie-detail.webp" width="720" height="1565" loading="lazy" alt="A film page: Resume with time left, Start Over, Downloaded and Favourite, then the story, cast and format."></div>
+          <figcaption><span class="n">04</span><h3>Film page</h3><p>Resume where you stopped, download it, see cast, dates and format.</p></figcaption>
         </figure>
         <figure class="shot">
-          <div class="device" data-frame><img data-shot="series" src="assets/shots/ios/series.webp" width="720" height="1565" loading="lazy" alt="Series: a poster grid of shows with genre labels."></div>
-          <figcaption><span class="n">05</span><h3>Series</h3><p>Shows laid out by season and episode, from the same playlist.</p></figcaption>
+          <div class="device" data-frame><img data-shot="series" src="assets/shots/ios/series.webp" width="720" height="1565" loading="lazy" alt="Series: a poster grid of shows."></div>
+          <figcaption><span class="n">05</span><h3>Series</h3><p>Shows by season and episode, with the next episode ready.</p></figcaption>
         </figure>
         <figure class="shot">
-          <div class="device" data-frame><img data-shot="settings" src="assets/shots/ios/settings.webp" width="720" height="1565" loading="lazy" alt="Settings: source, server, catalogue counts and a Refresh now action."></div>
-          <figcaption><span class="n">06</span><h3>Settings</h3><p>What was loaded and when, several sources, refresh in one tap.</p></figcaption>
+          <div class="device" data-frame><img data-shot="downloads" src="assets/shots/ios/downloads.webp" width="720" height="1565" loading="lazy" alt="Downloads: storage used and free, one episode downloading, two films ready to watch."></div>
+          <figcaption><span class="n">06</span><h3>Downloads</h3><p>Films and episodes to watch offline, with the space they take.</p></figcaption>
+        </figure>
+        <figure class="shot">
+          <div class="device" data-frame><img data-shot="settings" src="assets/shots/ios/settings.webp" width="720" height="1565" loading="lazy" alt="Settings: the provider account card with status, connections in use and expiry."></div>
+          <figcaption><span class="n">07</span><h3>Settings</h3><p>Your provider account: connections in use and when the line expires.</p></figcaption>
         </figure>
       </div>
     </div>
@@ -542,13 +561,14 @@ footer a:hover { color: var(--text); }
           <div class="head">
             <span class="eyebrow">Same player, two platforms</span>
             <h2 id="native-h">Built natively for each phone.</h2>
-            <p>One design, written twice: SwiftUI on iPhone, Jetpack Compose on Android. Same
-               screens, same behaviour, and each one feels at home on its own platform.</p>
+            <p>One design, written natively: SwiftUI on iPhone, iPad and Mac, Jetpack Compose on
+               Android. Same behaviour, and each one feels at home on its own platform.</p>
           </div>
           <ul class="notes">
             <li><span class="mono">IPHONE · iOS 17+</span><b>Glass tab bar, native gestures</b><span>AVFoundation plays first; libVLC takes over for streams it refuses.</span></li>
             <li><span class="mono">ANDROID · 7.0+</span><b>Material navigation, system back</b><span>ExoPlayer plays first, with an automatic libVLC fallback.</span></li>
-            <li><span class="mono">BOTH</span><b>One set of design tokens</b><span>Same colours, type and spacing, so switching phones never feels like switching apps.</span></li>
+            <li><span class="mono">MAC · macOS 14+</span><b>A real Mac app</b><span>Sidebar, sortable tables and an inspector, from the same App Store download as the iPhone app.</span></li>
+            <li><span class="mono">ALL</span><b>One set of design tokens</b><span>Same colours, type and spacing, so switching phones never feels like switching apps.</span></li>
           </ul>
         </div>
         <div class="pair">
@@ -589,9 +609,24 @@ footer a:hover { color: var(--text); }
           <p>Reads your provider's EPG (XMLTV) to show what's on now and next for every channel.</p>
         </article>
         <article class="feature">
-          <span class="ic"><svg aria-hidden="true"><use href="#i-film"/></svg></span>
-          <h3>Films and series</h3>
-          <p>Films with plot and cast, series with seasons and episodes, all from the same playlist.</p>
+          <span class="ic"><svg aria-hidden="true"><use href="#i-resume"/></svg></span>
+          <h3>Continue Watching</h3>
+          <p>Films and episodes pick up where you stopped, and the next episode is waiting when one ends.</p>
+        </article>
+        <article class="feature">
+          <span class="ic"><svg aria-hidden="true"><use href="#i-download"/></svg></span>
+          <h3>Downloads for offline</h3>
+          <p>Save films and episodes to watch without a connection. Wi-Fi only, unless you allow mobile data.</p>
+        </article>
+        <article class="feature">
+          <span class="ic"><svg aria-hidden="true"><use href="#i-user"/></svg></span>
+          <h3>Your provider account</h3>
+          <p>For Xtream Codes logins: connections in use against your limit, and when the line expires.</p>
+        </article>
+        <article class="feature">
+          <span class="ic"><svg aria-hidden="true"><use href="#i-sparkle"/></svg></span>
+          <h3>See what's new</h3>
+          <p>Each title shows when your provider added it, and anything from the last seven days is marked NEW.</p>
         </article>
         <article class="feature">
           <span class="ic"><svg aria-hidden="true"><use href="#i-moon"/></svg></span>
@@ -661,8 +696,8 @@ footer a:hover { color: var(--text); }
         </details>
         <details>
           <summary>Which devices does it run on?</summary>
-          <p>Android phones and tablets running Android 7.0 or later, and iPhones and iPads
-             running iOS 17 or later.</p>
+          <p>Android phones and tablets running Android 7.0 or later, iPhones and iPads running
+             iOS 17 or later, and Macs running macOS 14 or later (the same App Store download).</p>
         </details>
         <details>
           <summary>Does it collect my data?</summary>
@@ -670,6 +705,11 @@ footer a:hover { color: var(--text); }
              through Firebase Analytics. Never your logins, links or channel names. Your provider
              password is encrypted on the device and sent only to the server you entered. There is no
              account, no advertising ID and no server of ours. See the <a href="privacy/">privacy policy</a>.</p>
+        </details>
+        <details>
+          <summary>Can I watch without a connection?</summary>
+          <p>Yes, films and episodes. Download them from their page and they play from the phone
+             later. Live channels can't be downloaded. Downloads wait for Wi-Fi unless you allow mobile data.</p>
         </details>
         <details>
           <summary>Why won't a channel play?</summary>
@@ -698,7 +738,7 @@ footer a:hover { color: var(--text); }
         </a>
       </div>
       <div class="req">
-        <span>Android 7.0+</span><span>iOS 17+</span><span>Your own M3U or Xtream Codes source</span>
+        <span>Android 7.0+</span><span>iOS 17+</span><span>macOS 14+</span><span>Your own M3U or Xtream Codes source</span>
       </div>
     </div>
   </section>
@@ -748,7 +788,7 @@ footer a:hover { color: var(--text); }
     });
   });
   // Warm the other platform's images so the swap doesn't flash.
-  ['home','livetv','categories','movies','series','settings'].forEach(n => { new Image().src = `assets/shots/android/${n}.webp`; });
+  ['home','livetv','movies','movie-detail','series','downloads','settings'].forEach(n => { new Image().src = `assets/shots/android/${n}.webp`; });
 })();
 </script>
 </body>
