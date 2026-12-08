@@ -1,0 +1,281 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Why an IPTV channel won't play — King IPTV Player</title>
+<meta name="description" content="A channel stays black or keeps buffering? Use the Stream info panel in King IPTV Player to tell if the app, your network or the provider is the cause.">
+<link rel="canonical" href="https://kingiptv.zaplatform.com/guides/iptv-channel-not-playing/">
+<meta name="theme-color" content="#0B0C0E">
+<link rel="icon" type="image/png" href="/favicon.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="King IPTV Player">
+<meta property="og:locale" content="en">
+<meta property="og:title" content="Why an IPTV channel won't play — King IPTV Player">
+<meta property="og:description" content="A channel stays black or keeps buffering? Use the Stream info panel in King IPTV Player to tell if the app, your network or the provider is the cause.">
+<meta property="og:url" content="https://kingiptv.zaplatform.com/guides/iptv-channel-not-playing/">
+<meta property="og:image" content="https://kingiptv.zaplatform.com/og.png">
+<meta property="og:image:width" content="1024">
+<meta property="og:image:height" content="500">
+<meta property="og:image:alt" content="King IPTV Player, an IPTV player for Android, iPhone and iPad">
+<meta name="twitter:card" content="summary_large_image">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "TechArticle",
+      "headline": "Why an IPTV channel won't play: app, network or provider?",
+      "description": "A channel stays black or keeps buffering? Use the Stream info panel in King IPTV Player to tell if the app, your network or the provider is the cause.",
+      "url": "https://kingiptv.zaplatform.com/guides/iptv-channel-not-playing/",
+      "mainEntityOfPage": "https://kingiptv.zaplatform.com/guides/iptv-channel-not-playing/",
+      "inLanguage": "en",
+      "datePublished": "2026-12-08",
+      "dateModified": "2026-12-08",
+      "image": "https://kingiptv.zaplatform.com/og.png",
+      "author": {
+        "@type": "Organization",
+        "name": "ZaPlatform",
+        "url": "https://zaplatform.com/",
+        "email": "support@zaplatform.com"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "ZaPlatform",
+        "url": "https://zaplatform.com/",
+        "email": "support@zaplatform.com"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://kingiptv.zaplatform.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Guides",
+          "item": "https://kingiptv.zaplatform.com/guides/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Channel won't play",
+          "item": "https://kingiptv.zaplatform.com/guides/iptv-channel-not-playing/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Why does the app say all connections are in use?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Your provider limits how many devices can watch on one line at the same time, and that limit is reached. Stop playback on another device, or pause a download, and try again. For Xtream Codes logins, Settings › Your provider account shows Connections in use against your limit."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What does it mean when Decoder says libVLC?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "ExoPlayer could not draw a picture from that stream, so the app switched to libVLC automatically at the same position. libVLC plays more formats but decodes in software, so it works the phone harder."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why is there sound but no picture?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The stream may carry no video track the phone can decode. When no decoder is left to try, Stream info says “No video in this stream — audio only”. Other channels on the playlist are usually unaffected."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can King IPTV Player fix a channel that is down?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. King IPTV Player is a player only and hosts no content. When the provider's server sends nothing, every player shows the same result."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+<link rel="preload" href="../../fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <a class="brand" href="../../">
+      <img src="../../assets/icon.webp" alt="" width="28" height="28">
+      <span>King IPTV Player</span>
+    </a>
+    <nav aria-label="Site">
+      <a href="../../guides/">Guides</a>
+      <a class="button button-sm" href="https://play.google.com/store/apps/details?id=com.zaplatform.kingiptv&amp;referrer=utm_source%3Dkingiptv_site%26utm_medium%3Diptv-channel-not-playing%26utm_campaign%3Dorganic">Get the app</a>
+    </nav>
+  </div>
+</div>
+
+<div class="wrap">
+
+<main>
+  <header>
+    <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="../../">Home</a></li><li><a href="../../guides/">Guides</a></li><li aria-current="page">Channel won't play</li></ol></nav>
+    <span class="pill">Android guide</span>
+    <h1>Why an IPTV channel won't play: app, network or provider?</h1>
+    <p class="lead">When a channel stays black, buffers or drops out, the cause is nearly always one of three things: the player, your network or the provider's server. King IPTV Player's Stream info panel shows what the server is actually sending, which is usually enough to tell them apart.</p>
+  </header>
+
+  <div class="card notice" role="note">
+    <span class="tag">Hosts no content</span>
+    <p><strong>King IPTV Player is a player only.</strong> It has no channels, no playlists and
+       nothing to watch until you add your own source from a service you already use. It is not
+       affiliated with any provider and does not sell, resell or recommend one. Only add playlists
+       you have the right to watch.</p>
+  </div>
+
+  <h2>What the app tries before it gives up</h2>
+  <p>Every stream starts on ExoPlayer, the hardware decoder built into Android. If ExoPlayer can't
+     produce a picture, the app hands the stream to libVLC automatically, at the same position. For
+     live channels from an Xtream Codes login it also tries the other stream formats the server
+     offers. Only when all of that fails does it stop and say so, with a
+     <strong>Try again</strong> button and a <strong>Details</strong> line.</p>
+
+  <h2>Step 1: read the message</h2>
+  <table>
+    <thead><tr><th scope="col">What you see</th><th scope="col">Most likely cause</th></tr></thead>
+    <tbody>
+      <tr><td>All connections are in use</td><td>Provider. Your line allows a set number of devices at once and they are all busy: another phone, a TV box, or a download.</td></tr>
+      <tr><td>The server refused the stream for this line</td><td>Provider. Often the same connection limit, reported differently.</td></tr>
+      <tr><td>The server accepted the request but sent no video</td><td>Network or provider. The request timed out; other channels may still work.</td></tr>
+      <tr><td>The server answered, but not with a stream this player can read</td><td>The stream itself. The decoders refused the way the channel is packaged.</td></tr>
+      <tr><td>Other channels on this playlist are still working</td><td>Usually that one channel, at the provider.</td></tr>
+    </tbody>
+  </table>
+  <p><strong>Details</strong> holds what the decoder actually reported: an error number, and how many
+     attempts were made.</p>
+
+  <h2>Step 2: open Stream info</h2>
+  <ol class="steps">
+    <li>Start the channel and give it a few seconds.</li>
+    <li>Tap the picture to bring up the controls.</li>
+    <li>Tap the sliders icon at the top right, labelled <strong>Stream info</strong>, next to
+        picture-in-picture.</li>
+    <li>Read the panel that slides up, then close it with the &#x2715; button.</li>
+  </ol>
+
+  <h2>Step 3: read the figures</h2>
+  <p>Every figure is read from the running decoder, not estimated.</p>
+  <table>
+    <thead><tr><th scope="col">Row</th><th scope="col">What it tells you</th></tr></thead>
+    <tbody>
+      <tr><td>Resolution, Video codec, Audio codec</td><td>What the server sent. A dash means nothing has been decoded yet.</td></tr>
+      <tr><td>Bitrate</td><td>How fast data is arriving. <strong>Bitrate · last 60s</strong> graphs the last minute.</td></tr>
+      <tr><td>Buffer health</td><td>Seconds of video waiting to play. Under libVLC it reads <code>steady</code> or <code>draining</code>.</td></tr>
+      <tr><td>Dropped frames</td><td>Frames the phone couldn't show in time. It turns amber above zero.</td></tr>
+      <tr><td>Decoder</td><td>ExoPlayer, or libVLC in amber once the app has switched.</td></tr>
+    </tbody>
+  </table>
+  <p>Two notes can appear above the figures: <strong>No video in this stream — audio only</strong>,
+     and a warning when the audio is AC-3 or E-AC-3, which many phones cannot decode.</p>
+
+  <h2>Step 4: decide who can fix it</h2>
+  <h3>It's the provider when&hellip;</h3>
+  <ul>
+    <li>the message says the connections are in use, or the server refused the stream;</li>
+    <li>the bitrate stays at zero from the start, on any network;</li>
+    <li>other channels on the same playlist play and this one never does;</li>
+    <li><strong>Settings › Your provider account</strong> shows the line has expired or every connection is taken.</li>
+  </ul>
+  <p>Only your provider can fix these. The app plays what the server sends; it can't repair a channel
+     that is down at the source.</p>
+  <h3>It's your network when&hellip;</h3>
+  <ul>
+    <li>buffer health keeps falling towards zero and the bitrate graph dips and spikes;</li>
+    <li>many channels stutter at once, then recover together;</li>
+    <li>it plays smoothly on another network. Switch between Wi-Fi and mobile data to check.</li>
+  </ul>
+  <h3>It's the app or the phone when&hellip;</h3>
+  <ul>
+    <li>the bitrate is steady and the buffer healthy, yet the picture freezes or stays black;</li>
+    <li>dropped frames climb quickly. A high-resolution stream can be too much for an older phone,
+        especially under libVLC, which decodes in software;</li>
+    <li>you see the audio-only or AC-3 note. For AC-3, tap <strong>CC</strong> in the player and try
+        another track under <strong>Audio</strong>.</li>
+  </ul>
+
+  <h2>Step 5: tell us</h2>
+  <p>If it looks like the app, email <a href="mailto:support@zaplatform.com">support@zaplatform.com</a>
+     with the Stream info figures, the <strong>Details</strong> line and your phone model. Never send
+     your login or playlist link; we don't need them.</p>
+
+  <h2 id="questions">Questions</h2>
+  <div class="faq">
+    <h3>Why does the app say all connections are in use?</h3>
+    <p>Your provider limits how many devices can watch on one line at the same time, and that limit is reached. Stop playback on another device, or pause a download, and try again. For Xtream Codes logins, <strong>Settings › Your provider account</strong> shows <strong>Connections in use</strong> against your limit.</p>
+    <h3>What does it mean when Decoder says libVLC?</h3>
+    <p>ExoPlayer could not draw a picture from that stream, so the app switched to libVLC automatically at the same position. libVLC plays more formats but decodes in software, so it works the phone harder.</p>
+    <h3>Why is there sound but no picture?</h3>
+    <p>The stream may carry no video track the phone can decode. When no decoder is left to try, Stream info says &ldquo;No video in this stream — audio only&rdquo;. Other channels on the playlist are usually unaffected.</p>
+    <h3>Can King IPTV Player fix a channel that is down?</h3>
+    <p>No. King IPTV Player is a player only and hosts no content. When the provider's server sends nothing, every player shows the same result.</p>
+  </div>
+
+  <div class="card get">
+    <img src="../../assets/icon.webp" alt="" width="56" height="56" loading="lazy">
+    <div>
+      <h2>Get King IPTV Player</h2>
+      <p>Free on Google Play for Android 7.0 and later, with no ads, no account and no in-app
+         purchases. Bring your own playlist or login.</p>
+      <div class="cta">
+        <a class="store store-play" href="https://play.google.com/store/apps/details?id=com.zaplatform.kingiptv&amp;referrer=utm_source%3Dkingiptv_site%26utm_medium%3Diptv-channel-not-playing%26utm_campaign%3Dorganic">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4.6 2.3a1 1 0 0 0-.6.9v17.6a1 1 0 0 0 .6.9l10-9.7-10-9.7Zm11.1 8.6 2.9-2.8-11.5-6.6 8.6 9.4Zm0 2.2-8.6 9.4 11.5-6.6-2.9-2.8Zm3.9-3.8-2.9 1.7 2.9 2.8 1.2-.7c.8-.5.8-1.6 0-2.1l-1.2-1.7Z"/></svg>
+          <span><small>Get it on</small><strong>Google Play</strong></span>
+        </a>
+        <p class="note">On iPhone, iPad or Mac? It is also on the
+           <a href="https://apps.apple.com/app/id6807144978">App Store</a>.</p>
+      </div>
+    </div>
+  </div>
+
+  <h2>More guides</h2>
+  <ul class="guide-list">
+    <li><a href="../../guides/xtream-codes-login-android/"><strong>How to add an Xtream Codes login on Android</strong><span>Where the server URL, username and password go, and what each sign-in message means.</span></a></li>
+    <li><a href="../../guides/m3u-playlist-android/"><strong>How to open an M3U / M3U8 playlist on Android</strong><span>Open a playlist by link or from a file, keep it up to date, and fix one that won't load.</span></a></li>
+    <li><a href="../../guides/iptv-epg-tv-guide/"><strong>How to use the TV guide (EPG) in an IPTV player</strong><span>Where guide data comes from, where the app shows what's on now, and why times can be wrong.</span></a></li>
+    <li><a href="../../guides/download-films-series-offline/"><strong>How to download IPTV films and series to watch offline</strong><span>Save films and episodes over Wi-Fi, manage the Downloads tab, and watch with no connection.</span></a></li>
+  </ul>
+  <p><a href="../../guides/">All guides</a> · <a href="../../">King IPTV Player home</a></p>
+</main>
+
+<hr>
+<footer>
+  <nav class="footer-links" aria-label="Footer">
+    <a href="../../">King IPTV Player</a>
+    <a href="../../guides/">Guides</a>
+    <a href="../../privacy/">Privacy policy</a>
+    <a href="mailto:support@zaplatform.com">support@zaplatform.com</a>
+    <a href="https://play.google.com/store/apps/details?id=com.zaplatform.kingiptv&amp;referrer=utm_source%3Dkingiptv_site%26utm_medium%3Diptv-channel-not-playing%26utm_campaign%3Dorganic">Google Play</a>
+    <a href="https://apps.apple.com/app/id6807144978">App Store</a>
+  </nav>
+  <p>© 2026 ZaPlatform. King IPTV Player hosts and provides no content and is not affiliated with
+     any IPTV provider.</p>
+</footer>
+
+</div>
+</body>
+</html>

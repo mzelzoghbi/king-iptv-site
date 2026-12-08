@@ -144,3 +144,90 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-
 
 .faq h3 { margin: 24px 0 6px; font-size: 15px; }
 .faq p { margin: 0; }
+
+/* ---------- Guides (guides/) ----------
+   Long-form help pages. Same tokens as the rest of the site; the top bar,
+   store button and notice band follow the home page's nav, .store-play and
+   "Hosts no content" band. */
+.topbar {
+  position: sticky; top: 0; z-index: 10;
+  background: rgba(11, 12, 14, 0.86);
+  -webkit-backdrop-filter: saturate(160%) blur(16px);
+  backdrop-filter: saturate(160%) blur(16px);
+  border-bottom: 1px solid var(--hairline);
+}
+.topbar .wrap { display: flex; align-items: center; gap: 16px; min-height: 56px; }
+.brand { display: flex; align-items: center; gap: 10px; color: var(--text); font-weight: 600; }
+.brand:hover { text-decoration: none; }
+.brand img { width: 28px; height: 28px; border-radius: 7px; }
+.topbar nav { margin-left: auto; display: flex; align-items: center; gap: 16px; font-size: 14px; }
+.topbar nav a:not(.button) { color: var(--text-secondary); }
+.topbar nav a:not(.button):hover { color: var(--text); text-decoration: none; }
+.button-sm { padding: 8px 12px; font-size: 14px; }
+@media (max-width: 380px) { .brand span { display: none; } }
+
+.crumbs { font-size: 13px; line-height: 18px; margin: 0 0 20px; }
+.crumbs ol { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 4px 8px;
+             max-width: none; color: var(--text-tertiary); }
+.crumbs li { margin: 0; }
+.crumbs li + li::before { content: "›"; margin-right: 8px; }
+.crumbs a { color: var(--text-secondary); }
+
+ol { color: var(--text-secondary); max-width: 34em; padding-left: 20px; }
+ol.steps { list-style: none; counter-reset: step; padding: 0; margin: 16px 0; }
+ol.steps > li { counter-increment: step; position: relative; padding-left: 40px; margin-bottom: 14px; }
+ol.steps > li::before {
+  content: counter(step);
+  position: absolute; left: 0; top: -3px;
+  width: 26px; height: 26px; border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  background: rgba(255, 176, 32, 0.12); color: var(--accent);
+  font-size: 13px; font-weight: 600;
+}
+
+code {
+  font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+  font-size: 13px; color: var(--text);
+  background: var(--surface); border: 1px solid var(--hairline);
+  border-radius: 4px; padding: 1px 5px; overflow-wrap: anywhere;
+}
+
+.notice { border-color: rgba(255, 176, 32, 0.4); }
+.notice .tag {
+  display: inline-block; margin-bottom: 10px;
+  font-size: 11px; line-height: 14px; font-weight: 600;
+  letter-spacing: 0.06em; text-transform: uppercase; color: var(--accent);
+}
+.notice p { margin: 0; }
+
+.store {
+  display: inline-flex; align-items: center; gap: 12px;
+  min-height: 56px; padding: 0 20px 0 16px;
+  border-radius: var(--radius-card);
+}
+.store:hover { text-decoration: none; filter: brightness(1.08); }
+.store svg { width: 24px; height: 24px; flex: none; }
+.store small { display: block; font-size: 11px; line-height: 1.2; font-weight: 500; opacity: 0.72; }
+.store strong { display: block; font-size: 17px; line-height: 1.2; color: inherit; }
+.store-play { background: var(--accent); color: var(--base); }
+.store-play:focus-visible { outline-color: var(--text); }
+
+.get { display: grid; gap: 16px; grid-template-columns: 56px 1fr; align-items: start; }
+.get img { width: 56px; height: 56px; border-radius: var(--radius-card); }
+.get h2 { margin: 0 0 8px; font-size: 17px; line-height: 22px; letter-spacing: 0; }
+.get p { margin: 0; }
+.get .cta { margin-top: 16px; }
+@media (max-width: 480px) { .get { grid-template-columns: 1fr; } }
+
+.guide-list { list-style: none; padding: 0; margin: 16px 0 24px; display: grid; gap: 12px; max-width: none; }
+.guide-list li { margin: 0; }
+.guide-list a {
+  display: block; padding: 16px 20px;
+  background: var(--surface); border: 1px solid var(--hairline); border-radius: var(--radius-card);
+}
+.guide-list a:hover { text-decoration: none; border-color: rgba(255, 176, 32, 0.4); }
+.guide-list strong { display: block; font-size: 15px; line-height: 20px; }
+.guide-list span { display: block; margin-top: 4px; font-size: 13px; line-height: 18px; color: var(--text-secondary); }
+
+.footer-links { display: flex; flex-wrap: wrap; gap: 8px 20px; margin: 0 0 12px; }
+footer p { color: inherit; }

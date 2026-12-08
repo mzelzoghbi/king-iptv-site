@@ -377,6 +377,7 @@ section.block { padding: 88px 0; }
 .faq details[open] summary::after { transform: rotate(225deg); margin-top: -2px; }
 .faq details p { padding: 0 20px 20px; color: var(--text-2); }
 .faq a { color: var(--accent); }
+.faq .more { margin-top: 12px; color: var(--text-2); font-size: 15px; }
 
 /* Final CTA */
 .final { text-align: center; padding: 96px 0; border-top: 1px solid var(--hairline); position: relative; overflow: hidden; }
@@ -433,6 +434,7 @@ footer a:hover { color: var(--text); }
       <a href="#screens">Screens</a>
       <a href="#features">Features</a>
       <a href="#faq">FAQ</a>
+      <a href="guides/">Guides</a>
     </nav>
     <a class="btn btn-primary btn-sm" href="#download">Get the app</a>
   </div>
@@ -456,7 +458,7 @@ footer a:hover { color: var(--text); }
           On iPhone, Android and Mac.
         </p>
         <div class="ctas">
-          <a class="store store-play" href="https://play.google.com/store/apps/details?id=com.zaplatform.kingiptv">
+          <a class="store store-play" href="https://play.google.com/store/apps/details?id=com.zaplatform.kingiptv&amp;referrer=utm_source%3Dkingiptv_site%26utm_medium%3Dhome%26utm_campaign%3Dorganic">
             <svg aria-hidden="true"><use href="#i-play"/></svg>
             <span><small>Get it on</small><strong>Google Play</strong></span>
           </a>
@@ -511,10 +513,10 @@ footer a:hover { color: var(--text); }
              No mock-ups, no real broadcasters.</p>
         </div>
         <div class="seg" role="tablist" aria-label="Platform">
-          <button role="tab" aria-selected="true" aria-controls="strip" data-platform="ios">
+          <button type="button" role="tab" aria-selected="true" aria-controls="strip" data-platform="ios">
             <svg aria-hidden="true"><use href="#i-apple"/></svg>iPhone
           </button>
-          <button role="tab" aria-selected="false" aria-controls="strip" data-platform="android">
+          <button type="button" role="tab" aria-selected="false" aria-controls="strip" data-platform="android">
             <svg aria-hidden="true"><use href="#i-android"/></svg>Android
           </button>
         </div>
@@ -653,7 +655,7 @@ footer a:hover { color: var(--text); }
            is the app, your network or the provider.</p>
       </div>
       <div>
-        <div class="panel" aria-label="Example of the Stream info panel">
+        <div class="panel" role="group" aria-label="Example of the Stream info panel">
           <div class="top"><b>Stream info</b><span class="live">LIVE</span></div>
           <div class="row"><span class="k">Resolution</span><span class="v">1920 × 1080</span></div>
           <div class="row"><span class="k">Video</span><span class="v">H.264 · 50 fps</span></div>
@@ -717,6 +719,8 @@ footer a:hover { color: var(--text); }
              fails. If it still won't play, open <strong>Stream info</strong> in the player to see what
              the server actually sent.</p>
         </details>
+        <p class="more">Step by step: <a href="guides/">guides</a> to adding an Xtream Codes login or
+           M3U playlist, the TV guide, offline downloads and channels that won't play.</p>
       </div>
     </div>
   </section>
@@ -728,7 +732,7 @@ footer a:hover { color: var(--text); }
       <h2 id="final-h">Bring your playlist.</h2>
       <p>Free, with no ads and no account. Paste one link and start watching.</p>
       <div class="ctas">
-        <a class="store store-play" href="https://play.google.com/store/apps/details?id=com.zaplatform.kingiptv">
+        <a class="store store-play" href="https://play.google.com/store/apps/details?id=com.zaplatform.kingiptv&amp;referrer=utm_source%3Dkingiptv_site%26utm_medium%3Dhome%26utm_campaign%3Dorganic">
           <svg aria-hidden="true"><use href="#i-play"/></svg>
           <span><small>Get it on</small><strong>Google Play</strong></span>
         </a>
@@ -748,9 +752,10 @@ footer a:hover { color: var(--text); }
   <div class="wrap">
     <span>© 2026 ZaPlatform · King IPTV Player</span>
     <nav aria-label="Footer">
+      <a href="guides/">Guides</a>
       <a href="privacy/">Privacy policy</a>
       <a href="mailto:support@zaplatform.com">support@zaplatform.com</a>
-      <a href="https://play.google.com/store/apps/details?id=com.zaplatform.kingiptv">Google Play</a>
+      <a href="https://play.google.com/store/apps/details?id=com.zaplatform.kingiptv&amp;referrer=utm_source%3Dkingiptv_site%26utm_medium%3Dhome%26utm_campaign%3Dorganic">Google Play</a>
       <a href="https://apps.apple.com/app/id6807144978">App Store</a>
     </nav>
   </div>

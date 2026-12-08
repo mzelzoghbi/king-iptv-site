@@ -1,0 +1,279 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Add an Xtream Codes login on Android — King IPTV Player</title>
+<meta name="description" content="Where the server URL, username and password from your IPTV provider go in King IPTV Player for Android, and how to fix each sign-in error.">
+<link rel="canonical" href="https://kingiptv.zaplatform.com/guides/xtream-codes-login-android/">
+<meta name="theme-color" content="#0B0C0E">
+<link rel="icon" type="image/png" href="/favicon.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="King IPTV Player">
+<meta property="og:locale" content="en">
+<meta property="og:title" content="Add an Xtream Codes login on Android — King IPTV Player">
+<meta property="og:description" content="Where the server URL, username and password from your IPTV provider go in King IPTV Player for Android, and how to fix each sign-in error.">
+<meta property="og:url" content="https://kingiptv.zaplatform.com/guides/xtream-codes-login-android/">
+<meta property="og:image" content="https://kingiptv.zaplatform.com/og.png">
+<meta property="og:image:width" content="1024">
+<meta property="og:image:height" content="500">
+<meta property="og:image:alt" content="King IPTV Player, an IPTV player for Android, iPhone and iPad">
+<meta name="twitter:card" content="summary_large_image">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "TechArticle",
+      "headline": "How to add an Xtream Codes login on Android",
+      "description": "Where the server URL, username and password from your IPTV provider go in King IPTV Player for Android, and how to fix each sign-in error.",
+      "url": "https://kingiptv.zaplatform.com/guides/xtream-codes-login-android/",
+      "mainEntityOfPage": "https://kingiptv.zaplatform.com/guides/xtream-codes-login-android/",
+      "inLanguage": "en",
+      "datePublished": "2026-12-08",
+      "dateModified": "2026-12-08",
+      "image": "https://kingiptv.zaplatform.com/og.png",
+      "author": {
+        "@type": "Organization",
+        "name": "ZaPlatform",
+        "url": "https://zaplatform.com/",
+        "email": "support@zaplatform.com"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "ZaPlatform",
+        "url": "https://zaplatform.com/",
+        "email": "support@zaplatform.com"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://kingiptv.zaplatform.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Guides",
+          "item": "https://kingiptv.zaplatform.com/guides/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Xtream Codes login",
+          "item": "https://kingiptv.zaplatform.com/guides/xtream-codes-login-android/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Where do I find my Xtream Codes server URL?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "In the welcome email or account page from your IPTV provider, next to your username and password. King IPTV Player cannot look it up, and does not sell or supply logins."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do I need to include the port number?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, if your provider gave one, such as :8080. Without it the app contacts the server on the standard web port, which usually ends in “That server is not responding” or “That server sent something unexpected”."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why is the Connect button greyed out?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The server address doesn't look like an address yet, the username is empty, or the password is shorter than eight characters. A message under the field says which."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I use the same login on my phone and my tablet?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "That depends on how many connections your provider allows at once. Settings › Your provider account shows Connections in use against your limit, and when they are all taken, playback says so instead of showing a generic error."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+<link rel="preload" href="../../fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <a class="brand" href="../../">
+      <img src="../../assets/icon.webp" alt="" width="28" height="28">
+      <span>King IPTV Player</span>
+    </a>
+    <nav aria-label="Site">
+      <a href="../../guides/">Guides</a>
+      <a class="button button-sm" href="https://play.google.com/store/apps/details?id=com.zaplatform.kingiptv&amp;referrer=utm_source%3Dkingiptv_site%26utm_medium%3Dxtream-codes-login-android%26utm_campaign%3Dorganic">Get the app</a>
+    </nav>
+  </div>
+</div>
+
+<div class="wrap">
+
+<main>
+  <header>
+    <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="../../">Home</a></li><li><a href="../../guides/">Guides</a></li><li aria-current="page">Xtream Codes login</li></ol></nav>
+    <span class="pill">Android guide</span>
+    <h1>How to add an Xtream Codes login on Android</h1>
+    <p class="lead">Your provider gave you a server address, a username and a password. This guide shows where each one goes in King IPTV Player, what the app does with them, and what each message means if Connect doesn't work.</p>
+  </header>
+
+  <div class="card notice" role="note">
+    <span class="tag">Hosts no content</span>
+    <p><strong>King IPTV Player is a player only.</strong> It has no channels, no playlists and
+       nothing to watch until you add your own source from a service you already use. It is not
+       affiliated with any provider and does not sell, resell or recommend one. Only add playlists
+       you have the right to watch.</p>
+  </div>
+
+  <h2>What you need</h2>
+  <p>An Xtream Codes login is three details from your IPTV provider, usually in a welcome email or on
+     their account page:</p>
+  <ul>
+    <li><strong>Server URL</strong>: an address such as <code>http://example.net:8080</code>. The number after the colon is the port.</li>
+    <li><strong>Username</strong></li>
+    <li><strong>Password</strong></li>
+  </ul>
+  <p>You also need King IPTV Player, free on <a href="https://play.google.com/store/apps/details?id=com.zaplatform.kingiptv&amp;referrer=utm_source%3Dkingiptv_site%26utm_medium%3Dxtream-codes-login-android%26utm_campaign%3Dorganic">Google Play</a> for phones and
+     tablets running Android 7.0 or later. The app comes empty: it can't look up a login for you and
+     doesn't supply one.</p>
+
+  <h2>Add the login, step by step</h2>
+  <ol class="steps">
+    <li>Install King IPTV Player from <a href="https://play.google.com/store/apps/details?id=com.zaplatform.kingiptv&amp;referrer=utm_source%3Dkingiptv_site%26utm_medium%3Dxtream-codes-login-android%26utm_campaign%3Dorganic">Google Play</a> and open it.</li>
+    <li>On the welcome screen, tap <strong>Add your playlist</strong>. If you already have a source,
+        tap its name at the top of Home instead and choose <strong>Add source</strong>.</li>
+    <li>On <strong>Add a source</strong>, tap <strong>Xtream Codes login</strong>, the card that says
+        you were given a server address, a username and a password.</li>
+    <li>Optionally, fill in <strong>Playlist name</strong>. It is only the label you see in the app;
+        leave it empty and the app uses the server name.</li>
+    <li>Type or paste the <strong>Server URL</strong>, including the port if your provider gave one.
+        The app accepts <code>http://example.net:8080</code>, <code>example.net:8080</code>, a
+        trailing slash, or a full <code>player_api.php</code> link pasted whole, and keeps only the
+        address and port. Without <code>http://</code> or <code>https://</code> it assumes
+        <code>http://</code>.</li>
+    <li>Enter your <strong>Username</strong> and <strong>Password</strong>. Both are case-sensitive,
+        and a space copied from an email counts as a character.</li>
+    <li>Tap <strong>Connect</strong>. It stays greyed out until the server address looks valid, the
+        username is filled in and the password is at least eight characters.</li>
+    <li>Wait for the loading screen. It reads <strong>Signing in</strong>, then
+        <strong>Loading playlist</strong>, <strong>Loading movies</strong> and
+        <strong>Loading series</strong>, with running counts of categories, films and series. A large
+        line can take a minute.</li>
+  </ol>
+  <p>When loading finishes, the app opens on Home, with the Live TV, Movies, Series and Downloads
+     tabs ready.</p>
+
+  <h2>Check the login is working</h2>
+  <p>Tap the gear on Home to open <strong>Settings</strong>. Under
+     <strong>Your provider account</strong> you see the status your provider reports,
+     <strong>Connections in use</strong> against your limit, when the line <strong>Expires</strong>
+     and whether it is a <strong>Trial</strong>. The figures come from your provider's server and
+     include this device, so they are the quickest way to see what your line allows.</p>
+
+  <h2>If Connect doesn't work</h2>
+  <p>The app shows a plain-language message rather than an error code:</p>
+  <table>
+    <thead><tr><th scope="col">Message</th><th scope="col">What to do</th></tr></thead>
+    <tbody>
+      <tr><td>Those credentials were rejected</td><td>The server recognised the address but not the username or password. Check both against your provider's email, then tap <strong>Edit source</strong>.</td></tr>
+      <tr><td>That server address isn't valid</td><td>Compare it with your provider's email, including the port number.</td></tr>
+      <tr><td>That server is not responding</td><td>The server may be down, or the address may have a typo. Try again later, or from another network.</td></tr>
+      <tr><td>That server sent something unexpected</td><td>It answered, but not like an Xtream Codes panel. If you pasted a playlist link, follow the <a href="../../guides/m3u-playlist-android/">M3U playlist guide</a> instead.</td></tr>
+      <tr><td>Your provider is throttling this line</td><td>Too many requests went out too quickly. Wait a minute or two; the login itself is fine.</td></tr>
+      <tr><td>Your subscription has expired, or This account has been disabled</td><td>Only your provider can renew or restore the line.</td></tr>
+    </tbody>
+  </table>
+  <p>Tap <strong>Details</strong> under the message to see the technical code, in case your provider
+     or our support asks for it.</p>
+
+  <h2>More than one login</h2>
+  <p>You can keep several sources side by side, each with its own favourites. Tap the source name at
+     the top of Home or Live TV to open <strong>Switch source</strong>: <strong>Add source</strong>
+     starts these steps again, and <strong>Manage</strong> lets you reorder or remove sources.
+     Removing a source deletes its credentials from the phone; your provider account is
+     untouched.</p>
+
+  <h2>Where your password goes</h2>
+  <p>The password is encrypted on the phone with a key held in the Android keystore, and is sent only
+     to the server you typed in. King IPTV Player has no account and no server of its own, and never
+     sends your login to us. The <a href="../../privacy/">privacy policy</a> has the details.</p>
+
+  <h2 id="questions">Questions</h2>
+  <div class="faq">
+    <h3>Where do I find my Xtream Codes server URL?</h3>
+    <p>In the welcome email or account page from your IPTV provider, next to your username and password. King IPTV Player cannot look it up, and does not sell or supply logins.</p>
+    <h3>Do I need to include the port number?</h3>
+    <p>Yes, if your provider gave one, such as <code>:8080</code>. Without it the app contacts the server on the standard web port, which usually ends in &ldquo;That server is not responding&rdquo; or &ldquo;That server sent something unexpected&rdquo;.</p>
+    <h3>Why is the Connect button greyed out?</h3>
+    <p>The server address doesn't look like an address yet, the username is empty, or the password is shorter than eight characters. A message under the field says which.</p>
+    <h3>Can I use the same login on my phone and my tablet?</h3>
+    <p>That depends on how many connections your provider allows at once. <strong>Settings › Your provider account</strong> shows <strong>Connections in use</strong> against your limit, and when they are all taken, playback says so instead of showing a generic error.</p>
+  </div>
+
+  <div class="card get">
+    <img src="../../assets/icon.webp" alt="" width="56" height="56" loading="lazy">
+    <div>
+      <h2>Get King IPTV Player</h2>
+      <p>Free on Google Play for Android 7.0 and later, with no ads, no account and no in-app
+         purchases. Bring your own playlist or login.</p>
+      <div class="cta">
+        <a class="store store-play" href="https://play.google.com/store/apps/details?id=com.zaplatform.kingiptv&amp;referrer=utm_source%3Dkingiptv_site%26utm_medium%3Dxtream-codes-login-android%26utm_campaign%3Dorganic">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4.6 2.3a1 1 0 0 0-.6.9v17.6a1 1 0 0 0 .6.9l10-9.7-10-9.7Zm11.1 8.6 2.9-2.8-11.5-6.6 8.6 9.4Zm0 2.2-8.6 9.4 11.5-6.6-2.9-2.8Zm3.9-3.8-2.9 1.7 2.9 2.8 1.2-.7c.8-.5.8-1.6 0-2.1l-1.2-1.7Z"/></svg>
+          <span><small>Get it on</small><strong>Google Play</strong></span>
+        </a>
+        <p class="note">On iPhone, iPad or Mac? It is also on the
+           <a href="https://apps.apple.com/app/id6807144978">App Store</a>.</p>
+      </div>
+    </div>
+  </div>
+
+  <h2>More guides</h2>
+  <ul class="guide-list">
+    <li><a href="../../guides/m3u-playlist-android/"><strong>How to open an M3U / M3U8 playlist on Android</strong><span>Open a playlist by link or from a file, keep it up to date, and fix one that won't load.</span></a></li>
+    <li><a href="../../guides/iptv-channel-not-playing/"><strong>Why an IPTV channel won't play: app, network or provider?</strong><span>Use the Stream info panel to tell whether the app, your network or the provider is the cause.</span></a></li>
+    <li><a href="../../guides/iptv-epg-tv-guide/"><strong>How to use the TV guide (EPG) in an IPTV player</strong><span>Where guide data comes from, where the app shows what's on now, and why times can be wrong.</span></a></li>
+    <li><a href="../../guides/download-films-series-offline/"><strong>How to download IPTV films and series to watch offline</strong><span>Save films and episodes over Wi-Fi, manage the Downloads tab, and watch with no connection.</span></a></li>
+  </ul>
+  <p><a href="../../guides/">All guides</a> · <a href="../../">King IPTV Player home</a></p>
+</main>
+
+<hr>
+<footer>
+  <nav class="footer-links" aria-label="Footer">
+    <a href="../../">King IPTV Player</a>
+    <a href="../../guides/">Guides</a>
+    <a href="../../privacy/">Privacy policy</a>
+    <a href="mailto:support@zaplatform.com">support@zaplatform.com</a>
+    <a href="https://play.google.com/store/apps/details?id=com.zaplatform.kingiptv&amp;referrer=utm_source%3Dkingiptv_site%26utm_medium%3Dxtream-codes-login-android%26utm_campaign%3Dorganic">Google Play</a>
+    <a href="https://apps.apple.com/app/id6807144978">App Store</a>
+  </nav>
+  <p>© 2026 ZaPlatform. King IPTV Player hosts and provides no content and is not affiliated with
+     any IPTV provider.</p>
+</footer>
+
+</div>
+</body>
+</html>

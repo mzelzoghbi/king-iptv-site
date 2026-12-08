@@ -1,0 +1,271 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to use the IPTV TV guide (EPG) — King IPTV Player</title>
+<meta name="description" content="What an EPG is, where King IPTV Player for Android shows what's on now, how to set it up, and why a guide can be empty or show the wrong times.">
+<link rel="canonical" href="https://kingiptv.zaplatform.com/guides/iptv-epg-tv-guide/">
+<meta name="theme-color" content="#0B0C0E">
+<link rel="icon" type="image/png" href="/favicon.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="King IPTV Player">
+<meta property="og:locale" content="en">
+<meta property="og:title" content="How to use the IPTV TV guide (EPG) — King IPTV Player">
+<meta property="og:description" content="What an EPG is, where King IPTV Player for Android shows what's on now, how to set it up, and why a guide can be empty or show the wrong times.">
+<meta property="og:url" content="https://kingiptv.zaplatform.com/guides/iptv-epg-tv-guide/">
+<meta property="og:image" content="https://kingiptv.zaplatform.com/og.png">
+<meta property="og:image:width" content="1024">
+<meta property="og:image:height" content="500">
+<meta property="og:image:alt" content="King IPTV Player, an IPTV player for Android, iPhone and iPad">
+<meta name="twitter:card" content="summary_large_image">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "TechArticle",
+      "headline": "How to use the TV guide (EPG) in an IPTV player",
+      "description": "What an EPG is, where King IPTV Player for Android shows what's on now, how to set it up, and why a guide can be empty or show the wrong times.",
+      "url": "https://kingiptv.zaplatform.com/guides/iptv-epg-tv-guide/",
+      "mainEntityOfPage": "https://kingiptv.zaplatform.com/guides/iptv-epg-tv-guide/",
+      "inLanguage": "en",
+      "datePublished": "2026-12-08",
+      "dateModified": "2026-12-08",
+      "image": "https://kingiptv.zaplatform.com/og.png",
+      "author": {
+        "@type": "Organization",
+        "name": "ZaPlatform",
+        "url": "https://zaplatform.com/",
+        "email": "support@zaplatform.com"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "ZaPlatform",
+        "url": "https://zaplatform.com/",
+        "email": "support@zaplatform.com"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://kingiptv.zaplatform.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Guides",
+          "item": "https://kingiptv.zaplatform.com/guides/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "TV guide (EPG)",
+          "item": "https://kingiptv.zaplatform.com/guides/iptv-epg-tv-guide/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is an EPG in IPTV?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "An electronic programme guide: the schedule of what is on each live channel, published by your IPTV provider, usually as XMLTV or through an Xtream Codes panel. The player reads it and displays it."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why does my IPTV guide show the wrong times?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "When every programme is out by the same amount, the provider's guide data has the wrong time-zone offset. King IPTV Player converts times to your phone's time zone, so a correct guide shows correct times."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why do some channels have no programme information?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The provider publishes no guide data for those channels, or the channel's guide ID does not match. The channel still plays without it."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does King IPTV Player include its own TV guide?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Like the channels themselves, guide data comes from your provider. King IPTV Player hosts and provides no content."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+<link rel="preload" href="../../fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <a class="brand" href="../../">
+      <img src="../../assets/icon.webp" alt="" width="28" height="28">
+      <span>King IPTV Player</span>
+    </a>
+    <nav aria-label="Site">
+      <a href="../../guides/">Guides</a>
+      <a class="button button-sm" href="https://play.google.com/store/apps/details?id=com.zaplatform.kingiptv&amp;referrer=utm_source%3Dkingiptv_site%26utm_medium%3Diptv-epg-tv-guide%26utm_campaign%3Dorganic">Get the app</a>
+    </nav>
+  </div>
+</div>
+
+<div class="wrap">
+
+<main>
+  <header>
+    <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="../../">Home</a></li><li><a href="../../guides/">Guides</a></li><li aria-current="page">TV guide (EPG)</li></ol></nav>
+    <span class="pill">Android guide</span>
+    <h1>How to use the TV guide (EPG) in an IPTV player</h1>
+    <p class="lead">An EPG, or electronic programme guide, tells you what is on each live channel. This guide explains where that information comes from, where King IPTV Player shows it on Android, and what to check when it is missing or wrong.</p>
+  </header>
+
+  <div class="card notice" role="note">
+    <span class="tag">Hosts no content</span>
+    <p><strong>King IPTV Player is a player only.</strong> It has no channels, no playlists and
+       nothing to watch until you add your own source from a service you already use. It is not
+       affiliated with any provider and does not sell, resell or recommend one. Only add playlists
+       you have the right to watch.</p>
+  </div>
+
+  <h2>Where guide data comes from</h2>
+  <p>A player doesn't write the guide; your provider publishes it. It usually arrives in one of two
+     ways:</p>
+  <ul>
+    <li><strong>XMLTV</strong>: an XML file listing each channel's programmes with start and end
+        times. Channels in an M3U playlist are matched to it by their <code>tvg-id</code>.</li>
+    <li><strong>An Xtream Codes panel</strong>, which answers for one channel at a time with what is
+        on.</li>
+  </ul>
+  <p>Because the data is the provider's, a missing or wrong guide looks the same in every
+     player.</p>
+
+  <h2>Where King IPTV Player shows it</h2>
+  <ul>
+    <li><strong>Live TV</strong>: under each channel's name, the programme on now and a thin bar
+        showing how far into it you are.</li>
+    <li><strong>The player</strong>: tap the picture during a live channel. The bottom bar shows the
+        <strong>LIVE</strong> label, the programme title, its start and end time in your phone's
+        time, and a progress bar.</li>
+    <li><strong>Home › Live now</strong>: up to four of your favourite channels with what is on,
+        updated every thirty seconds. <strong>Guide</strong> beside the heading opens Live TV.</li>
+  </ul>
+  <p>The app shows what is on now rather than a full-day grid, and it doesn't record or offer
+     catch-up.</p>
+
+  <h2>Set it up</h2>
+  <h3>Xtream Codes login</h3>
+  <p>Nothing to set. As each channel row appears, the app asks your provider's panel what is on and
+     fills in the line when the answer arrives. See
+     <a href="../../guides/xtream-codes-login-android/">how to add an Xtream Codes login</a>.</p>
+  <h3>M3U playlist</h3>
+  <p>When you add the playlist, paste your provider's guide address into the optional
+     <strong>XMLTV EPG URL</strong> field, and the app saves it with the source. On Android today,
+     the programme line is filled in for Xtream Codes logins, so channels from an M3U playlist show
+     their names without a programme title. They still play normally. See
+     <a href="../../guides/m3u-playlist-android/">how to open an M3U playlist</a>.</p>
+
+  <h2>Keep your channels' guide in view</h2>
+  <ol class="steps">
+    <li>Open <strong>Live TV</strong>.</li>
+    <li>Tap the star at the right of a channel to add it to your favourites. Each source keeps its
+        own.</li>
+    <li>Tap <strong>Categories</strong> and choose <strong>Favorites</strong> to list only starred
+        channels, each with what is on now.</li>
+    <li>Go back to <strong>Home</strong>: <strong>Live now</strong> shows up to four favourites with
+        the programme and how far in it is.</li>
+    <li>Tap a channel in either place to start watching, then tap the picture to see the programme's
+        times.</li>
+  </ol>
+
+  <h2>When the guide is empty or wrong</h2>
+  <h3>No programme under a channel</h3>
+  <p>Your provider publishes no guide data for that channel, or the channel's guide ID doesn't match
+     it. Many providers only cover some channels. The channel still plays.</p>
+  <h3>Times are off by an hour or more</h3>
+  <p>King IPTV Player shows times in your phone's time zone. If every programme is shifted by the
+     same amount, the provider's guide data carries the wrong offset. <strong>Settings › Your provider
+     account</strong> shows the <strong>Server time zone</strong> your provider reports, which helps when you
+     ask them to correct it.</p>
+  <h3>The guide went quiet while you browsed</h3>
+  <p>So that your line isn't throttled, the app asks for at most two channels' guides at a time and
+     never asks twice for the same channel. If the panel refuses three requests in a row, it stops
+     asking for the rest of the session. Browsing and playback carry on; open the app again later and
+     it asks afresh.</p>
+
+  <h2 id="questions">Questions</h2>
+  <div class="faq">
+    <h3>What is an EPG in IPTV?</h3>
+    <p>An electronic programme guide: the schedule of what is on each live channel, published by your IPTV provider, usually as XMLTV or through an Xtream Codes panel. The player reads it and displays it.</p>
+    <h3>Why does my IPTV guide show the wrong times?</h3>
+    <p>When every programme is out by the same amount, the provider's guide data has the wrong time-zone offset. King IPTV Player converts times to your phone's time zone, so a correct guide shows correct times.</p>
+    <h3>Why do some channels have no programme information?</h3>
+    <p>The provider publishes no guide data for those channels, or the channel's guide ID does not match. The channel still plays without it.</p>
+    <h3>Does King IPTV Player include its own TV guide?</h3>
+    <p>No. Like the channels themselves, guide data comes from your provider. King IPTV Player hosts and provides no content.</p>
+  </div>
+
+  <div class="card get">
+    <img src="../../assets/icon.webp" alt="" width="56" height="56" loading="lazy">
+    <div>
+      <h2>Get King IPTV Player</h2>
+      <p>Free on Google Play for Android 7.0 and later, with no ads, no account and no in-app
+         purchases. Bring your own playlist or login.</p>
+      <div class="cta">
+        <a class="store store-play" href="https://play.google.com/store/apps/details?id=com.zaplatform.kingiptv&amp;referrer=utm_source%3Dkingiptv_site%26utm_medium%3Diptv-epg-tv-guide%26utm_campaign%3Dorganic">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4.6 2.3a1 1 0 0 0-.6.9v17.6a1 1 0 0 0 .6.9l10-9.7-10-9.7Zm11.1 8.6 2.9-2.8-11.5-6.6 8.6 9.4Zm0 2.2-8.6 9.4 11.5-6.6-2.9-2.8Zm3.9-3.8-2.9 1.7 2.9 2.8 1.2-.7c.8-.5.8-1.6 0-2.1l-1.2-1.7Z"/></svg>
+          <span><small>Get it on</small><strong>Google Play</strong></span>
+        </a>
+        <p class="note">On iPhone, iPad or Mac? It is also on the
+           <a href="https://apps.apple.com/app/id6807144978">App Store</a>.</p>
+      </div>
+    </div>
+  </div>
+
+  <h2>More guides</h2>
+  <ul class="guide-list">
+    <li><a href="../../guides/xtream-codes-login-android/"><strong>How to add an Xtream Codes login on Android</strong><span>Where the server URL, username and password go, and what each sign-in message means.</span></a></li>
+    <li><a href="../../guides/m3u-playlist-android/"><strong>How to open an M3U / M3U8 playlist on Android</strong><span>Open a playlist by link or from a file, keep it up to date, and fix one that won't load.</span></a></li>
+    <li><a href="../../guides/iptv-channel-not-playing/"><strong>Why an IPTV channel won't play: app, network or provider?</strong><span>Use the Stream info panel to tell whether the app, your network or the provider is the cause.</span></a></li>
+    <li><a href="../../guides/download-films-series-offline/"><strong>How to download IPTV films and series to watch offline</strong><span>Save films and episodes over Wi-Fi, manage the Downloads tab, and watch with no connection.</span></a></li>
+  </ul>
+  <p><a href="../../guides/">All guides</a> · <a href="../../">King IPTV Player home</a></p>
+</main>
+
+<hr>
+<footer>
+  <nav class="footer-links" aria-label="Footer">
+    <a href="../../">King IPTV Player</a>
+    <a href="../../guides/">Guides</a>
+    <a href="../../privacy/">Privacy policy</a>
+    <a href="mailto:support@zaplatform.com">support@zaplatform.com</a>
+    <a href="https://play.google.com/store/apps/details?id=com.zaplatform.kingiptv&amp;referrer=utm_source%3Dkingiptv_site%26utm_medium%3Diptv-epg-tv-guide%26utm_campaign%3Dorganic">Google Play</a>
+    <a href="https://apps.apple.com/app/id6807144978">App Store</a>
+  </nav>
+  <p>© 2026 ZaPlatform. King IPTV Player hosts and provides no content and is not affiliated with
+     any IPTV provider.</p>
+</footer>
+
+</div>
+</body>
+</html>

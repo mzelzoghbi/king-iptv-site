@@ -12,3 +12,11 @@
 ## Pages
 - [Home and FAQ](https://kingiptv.zaplatform.com/)
 - [Privacy policy](https://kingiptv.zaplatform.com/privacy/)
+
+## Guides (Android)
+- [All guides](https://kingiptv.zaplatform.com/guides/)
+- [How to add an Xtream Codes login on Android](https://kingiptv.zaplatform.com/guides/xtream-codes-login-android/): where the server URL, username and password go, and what each sign-in message means.
+- [How to open an M3U / M3U8 playlist on Android](https://kingiptv.zaplatform.com/guides/m3u-playlist-android/): by link or from a file, refreshing it, and load errors. On Android an M3U playlist loads as live channels; films and series come from Xtream Codes logins.
+- [Why an IPTV channel won't play](https://kingiptv.zaplatform.com/guides/iptv-channel-not-playing/): reading the player's error messages and the Stream info panel to tell the app, the network and the provider apart.
+- [How to use the TV guide (EPG)](https://kingiptv.zaplatform.com/guides/iptv-epg-tv-guide/): where guide data comes from, where the app shows what's on now, and why it can be empty or show wrong times.
+- [How to download films and series to watch offline](https://kingiptv.zaplatform.com/guides/download-films-series-offline/): the Download button, the Downloads tab, Wi-Fi and mobile data, and download errors. Live channels can't be downloaded.
