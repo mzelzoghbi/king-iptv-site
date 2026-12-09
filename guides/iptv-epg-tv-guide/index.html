@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>How to use the IPTV TV guide (EPG) — King IPTV Player</title>
-<meta name="description" content="What an EPG is, where King IPTV Player for Android shows what's on now, how to set it up, and why a guide can be empty or show the wrong times.">
+<meta name="description" content="What an EPG is, where King IPTV Player for Android shows what's on now and next, how to set it up, and why a guide can be empty or show the wrong times.">
 <link rel="canonical" href="https://kingiptv.zaplatform.com/guides/iptv-epg-tv-guide/">
 <meta name="theme-color" content="#0B0C0E">
 <link rel="icon" type="image/png" href="/favicon.png">
@@ -14,7 +14,7 @@
 <meta property="og:site_name" content="King IPTV Player">
 <meta property="og:locale" content="en">
 <meta property="og:title" content="How to use the IPTV TV guide (EPG) — King IPTV Player">
-<meta property="og:description" content="What an EPG is, where King IPTV Player for Android shows what's on now, how to set it up, and why a guide can be empty or show the wrong times.">
+<meta property="og:description" content="What an EPG is, where King IPTV Player for Android shows what's on now and next, how to set it up, and why a guide can be empty or show the wrong times.">
 <meta property="og:url" content="https://kingiptv.zaplatform.com/guides/iptv-epg-tv-guide/">
 <meta property="og:image" content="https://kingiptv.zaplatform.com/og.png">
 <meta property="og:image:width" content="1024">
@@ -29,12 +29,12 @@
     {
       "@type": "TechArticle",
       "headline": "How to use the TV guide (EPG) in an IPTV player",
-      "description": "What an EPG is, where King IPTV Player for Android shows what's on now, how to set it up, and why a guide can be empty or show the wrong times.",
+      "description": "What an EPG is, where King IPTV Player for Android shows what's on now and next, how to set it up, and why a guide can be empty or show the wrong times.",
       "url": "https://kingiptv.zaplatform.com/guides/iptv-epg-tv-guide/",
       "mainEntityOfPage": "https://kingiptv.zaplatform.com/guides/iptv-epg-tv-guide/",
       "inLanguage": "en",
       "datePublished": "2026-12-08",
-      "dateModified": "2026-12-08",
+      "dateModified": "2026-12-09",
       "image": "https://kingiptv.zaplatform.com/og.png",
       "author": {
         "@type": "Organization",
@@ -153,37 +153,52 @@
      ways:</p>
   <ul>
     <li><strong>XMLTV</strong>: an XML file listing each channel's programmes with start and end
-        times. Channels in an M3U playlist are matched to it by their <code>tvg-id</code>.</li>
+        times. Channels in an M3U playlist are matched to it by their <code>tvg-id</code>, or by
+        name when the IDs don't match.</li>
     <li><strong>An Xtream Codes panel</strong>, which answers for one channel at a time with what is
-        on.</li>
+        on now and next.</li>
   </ul>
   <p>Because the data is the provider's, a missing or wrong guide looks the same in every
      player.</p>
 
   <h2>Where King IPTV Player shows it</h2>
   <ul>
-    <li><strong>Live TV</strong>: under each channel's name, the programme on now and a thin bar
-        showing how far into it you are.</li>
+    <li><strong>Live TV</strong>: under each channel's name, <strong>Now</strong> with the
+        programme's start time and title, a thin bar showing how far into it you are, and
+        <strong>Next</strong> with when the following programme starts and what it is.</li>
     <li><strong>The player</strong>: tap the picture during a live channel. The bottom bar shows the
-        <strong>LIVE</strong> label, the programme title, its start and end time in your phone's
-        time, and a progress bar.</li>
-    <li><strong>Home › Live now</strong>: up to four of your favourite channels with what is on,
-        updated every thirty seconds. <strong>Guide</strong> beside the heading opens Live TV.</li>
+        <strong>LIVE</strong> label and the programme title, then <strong>Now</strong> with its start
+        and end time, a progress bar, and <strong>Next</strong> with the following programme's start
+        time and title.</li>
+    <li><strong>Home › Live now</strong>: up to four of your favourite channels with what is on now
+        and next, updated every thirty seconds. <strong>Guide</strong> beside the heading opens Live
+        TV.</li>
   </ul>
-  <p>The app shows what is on now rather than a full-day grid, and it doesn't record or offer
+  <p>Times are in your phone's time zone and follow its language and 12- or 24-hour setting. The
+     app shows what is on now and next rather than a full-day grid, and it doesn't record or offer
      catch-up.</p>
 
   <h2>Set it up</h2>
   <h3>Xtream Codes login</h3>
   <p>Nothing to set. As each channel row appears, the app asks your provider's panel what is on and
-     fills in the line when the answer arrives. See
+     fills in the Now and Next lines when the answer arrives. See
      <a href="../../guides/xtream-codes-login-android/">how to add an Xtream Codes login</a>.</p>
   <h3>M3U playlist</h3>
   <p>When you add the playlist, paste your provider's guide address into the optional
-     <strong>XMLTV EPG URL</strong> field, and the app saves it with the source. On Android today,
-     the programme line is filled in for Xtream Codes logins, so channels from an M3U playlist show
-     their names without a programme title. They still play normally. See
-     <a href="../../guides/m3u-playlist-android/">how to open an M3U playlist</a>.</p>
+     <strong>XMLTV EPG URL</strong> field, and the app saves it with the source. Leave it empty and
+     the app uses the guide address written in the playlist itself (<code>url-tvg</code> or
+     <code>x-tvg-url</code> on its first line), if your provider put one there; when that names
+     several guides, the app reads them in turn. Plain and gzipped (<code>.xml.gz</code>) guides both
+     work. See <a href="../../guides/m3u-playlist-android/">how to open an M3U playlist</a>.</p>
+  <p>The channels are ready to play straight away; the guide downloads in the background and the
+     Now and Next lines fill in when it arrives. The app keeps only your playlist's channels, from two
+     hours ago to a day ahead, and stores them on your phone, so the guide shows at once the next
+     time you open the app. It fetches the guide again every 12 hours, when you tap
+     <strong>Refresh now</strong> in Settings, and before what it has runs out.</p>
+  <p><strong>Settings › Source › TV guide</strong> shows when the guide last updated and how many of
+     the playlist's channels it covers, such as <strong>812 of 950 channels</strong>, or why it
+     couldn't be read (see below). A guide address often contains your username and password, so
+     the app uses it only to download the guide from your provider.</p>
 
   <h2>Keep your channels' guide in view</h2>
   <ol class="steps">
@@ -191,9 +206,9 @@
     <li>Tap the star at the right of a channel to add it to your favourites. Each source keeps its
         own.</li>
     <li>Tap <strong>Categories</strong> and choose <strong>Favorites</strong> to list only starred
-        channels, each with what is on now.</li>
+        channels, each with what is on now and next.</li>
     <li>Go back to <strong>Home</strong>: <strong>Live now</strong> shows up to four favourites with
-        the programme and how far in it is.</li>
+        the programme, how far in it is, and what follows.</li>
     <li>Tap a channel in either place to start watching, then tap the picture to see the programme's
         times.</li>
   </ol>
@@ -201,16 +216,34 @@
   <h2>When the guide is empty or wrong</h2>
   <h3>No programme under a channel</h3>
   <p>Your provider publishes no guide data for that channel, or the channel's guide ID doesn't match
-     it. Many providers only cover some channels. The channel still plays.</p>
+     it. Many providers only cover some channels. The channel still plays. With an M3U playlist, a
+     channel is matched by its <code>tvg-id</code> first and then by name, so one whose ID and name
+     both differ from the guide's stays blank.</p>
+  <h3>No programmes for any channel of an M3U playlist</h3>
+  <p>Open <strong>Settings</strong> from the gear on Home and look at <strong>TV guide</strong> under
+     <strong>Source</strong>:</p>
+  <table>
+    <thead><tr><th scope="col">Message</th><th scope="col">What it usually means</th></tr></thead>
+    <tbody>
+      <tr><td>No guide address</td><td>The <strong>XMLTV EPG URL</strong> field was left empty and the playlist names no guide. Ask your provider for their guide link and add the playlist again with it.</td></tr>
+      <tr><td>The guide address isn't valid</td><td>It isn't a full web address. Check that all of it was copied.</td></tr>
+      <tr><td>Couldn't reach the guide</td><td>The server didn't answer, or the download broke off. The app tries again later by itself.</td></tr>
+      <tr><td>The guide server answered HTTP 404 (or another number)</td><td>The link is wrong or has expired, or the server refused it. Ask your provider for a current one.</td></tr>
+      <tr><td>Not a readable XMLTV guide</td><td>The address answered with something else, such as a web page or a sign-in page.</td></tr>
+      <tr><td>No channels in this playlist match the guide</td><td>The guide is for other channels, or its channel IDs and names differ from the playlist's. Ask your provider which guide goes with this playlist.</td></tr>
+      <tr><td>The guide has nothing for today</td><td>The guide covers your channels, but its listings are out of date. That is on the provider's side.</td></tr>
+    </tbody>
+  </table>
   <h3>Times are off by an hour or more</h3>
   <p>King IPTV Player shows times in your phone's time zone. If every programme is shifted by the
      same amount, the provider's guide data carries the wrong offset. <strong>Settings › Your provider
      account</strong> shows the <strong>Server time zone</strong> your provider reports, which helps when you
      ask them to correct it.</p>
   <h3>The guide went quiet while you browsed</h3>
-  <p>So that your line isn't throttled, the app asks for at most two channels' guides at a time and
-     never asks twice for the same channel. If the panel refuses three requests in a row, it stops
-     asking for the rest of the session. Browsing and playback carry on; open the app again later and
+  <p>With an Xtream Codes login, so that your line isn't throttled, the app asks for at most two
+     channels' guides at a time, and asks again for a channel only once what it has runs out, at most
+     every half hour. If the panel refuses three requests in a row, it stops asking for the rest of
+     the session. Browsing and playback carry on; open the app again later and
      it asks afresh.</p>
 
   <h2 id="questions">Questions</h2>

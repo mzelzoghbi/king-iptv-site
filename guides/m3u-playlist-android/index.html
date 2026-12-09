@@ -34,7 +34,7 @@
       "mainEntityOfPage": "https://kingiptv.zaplatform.com/guides/m3u-playlist-android/",
       "inLanguage": "en",
       "datePublished": "2026-12-08",
-      "dateModified": "2026-12-08",
+      "dateModified": "2026-12-09",
       "image": "https://kingiptv.zaplatform.com/og.png",
       "author": {
         "@type": "Organization",
@@ -166,9 +166,11 @@
         name from the link.</li>
     <li>Paste the whole link into <strong>Playlist URL</strong>. Long links with <code>?</code> and
         <code>&amp;</code> in them are fine, as long as you copy all of it.</li>
-    <li>If your provider also gave you a guide address, usually ending in <code>.xml</code>, paste it
-        into the optional <strong>XMLTV EPG URL</strong> field. It is saved with the playlist. Skip
-        it and the app still plays.</li>
+    <li>If your provider also gave you a guide address, usually ending in <code>.xml</code> or
+        <code>.xml.gz</code>, paste it into the optional <strong>XMLTV EPG URL</strong> field. It is
+        saved with the playlist and fills in what is on now and next. Leave it empty and the app
+        uses the guide address written in the playlist, if there is one. Without a guide the app
+        still plays.</li>
     <li>Tap <strong>Load playlist</strong>. It stays greyed out until the link is a full web address.
         The loading screen counts channels as they are read and names the category being
         parsed.</li>
@@ -178,9 +180,9 @@
   <ol class="steps">
     <li>Save the <code>.m3u</code> or <code>.m3u8</code> file to your phone, for example in
         Downloads.</li>
-    <li>Open <strong>M3U playlist or file</strong> as above, and type a
-        <strong>Playlist name</strong> first if you want one: choosing the file starts loading
-        straight away.</li>
+    <li>Open <strong>M3U playlist or file</strong> as above, and fill in
+        <strong>Playlist name</strong> and <strong>XMLTV EPG URL</strong> first if you want them:
+        choosing the file starts loading straight away.</li>
     <li>Tap <strong>Choose a file</strong> and pick the playlist in Android's file picker. Every file
         is listed, because Android has no file type for playlists; the app checks the contents
         itself.</li>
@@ -193,7 +195,9 @@
      groups become categories. Tap <strong>Categories</strong> under the search field to open the
      picker: type in <strong>Filter categories</strong>, go back to one under
      <strong>Recently used</strong>, or scroll <strong>All categories</strong>, which shows how many
-     there are. Star a channel to add it to <strong>Favorites</strong>.</p>
+     there are. Star a channel to add it to <strong>Favorites</strong>. With a guide, each channel
+     also shows what is on now and next; see
+     <a href="../../guides/iptv-epg-tv-guide/">how to use the TV guide</a>.</p>
   <p>On Android, an M3U playlist loads as live channels. Films and series, with posters, resume
      points and downloads, come from an Xtream Codes login. If your provider offers the same line as
      a server address, username and password, see
@@ -203,7 +207,9 @@
   <p>The app keeps a copy of the playlist and reuses it for up to 24 hours, so it opens quickly. To
      fetch the latest version now, open <strong>Settings</strong> from the gear on Home and tap
      <strong>Refresh now</strong> under <strong>Catalogue</strong>. <strong>Last refreshed</strong>
-     shows when it last updated.</p>
+     shows when it last updated. Refreshing also fetches the TV guide again, which the app otherwise
+     does by itself every 12 hours; <strong>TV guide</strong> under <strong>Source</strong> shows
+     when it last updated.</p>
 
   <h2>If the playlist won't load</h2>
   <table>
@@ -250,7 +256,7 @@
   <ul class="guide-list">
     <li><a href="../../guides/xtream-codes-login-android/"><strong>How to add an Xtream Codes login on Android</strong><span>Where the server URL, username and password go, and what each sign-in message means.</span></a></li>
     <li><a href="../../guides/iptv-channel-not-playing/"><strong>Why an IPTV channel won't play: app, network or provider?</strong><span>Use the Stream info panel to tell whether the app, your network or the provider is the cause.</span></a></li>
-    <li><a href="../../guides/iptv-epg-tv-guide/"><strong>How to use the TV guide (EPG) in an IPTV player</strong><span>Where guide data comes from, where the app shows what's on now, and why times can be wrong.</span></a></li>
+    <li><a href="../../guides/iptv-epg-tv-guide/"><strong>How to use the TV guide (EPG) in an IPTV player</strong><span>Where guide data comes from, where the app shows what's on now and next, and why times can be wrong.</span></a></li>
     <li><a href="../../guides/download-films-series-offline/"><strong>How to download IPTV films and series to watch offline</strong><span>Save films and episodes over Wi-Fi, manage the Downloads tab, and watch with no connection.</span></a></li>
   </ul>
   <p><a href="../../guides/">All guides</a> · <a href="../../">King IPTV Player home</a></p>
